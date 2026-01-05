@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+    <meta charset="UTF-8">
+    <title>Minu Pank</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🏦 Minu Pank (Demo)</h1>
+
+    <!-- Login -->
+    <div class="card">
+        <h2>Sisselogimine</h2>
+        <input id="username" type="text" placeholder="Kasutajanimi">
+        <input id="password" type="password" placeholder="Parool">
+        <button onclick="login()">Logi sisse</button>
+        <p id="login-msg"></p>
+    </div>
+
+    <!-- Konto -->
+    <div class="card">
+        <h2>Konto ülevaade</h2>
+        <p><strong>Omanik:</strong> Mari Maasikas</p>
+        <p><strong>Saldo:</strong> €<span id="balance">1250</span></p>
+    </div>
+
+    <!-- Ülekanne -->
+    <div class="card">
+        <h2>Tee ülekanne</h2>
+        <input id="receiver" type="text" placeholder="Saaja konto">
+        <input id="amount" type="number" placeholder="Summa (€)">
+        <button onclick="sendMoney()">Saada raha</button>
+    </div>
+
+    <!-- Tehingud -->
+    <div class="card">
+        <h2>Viimased tehingud</h2>
+        <ul id="transactions">
+            <li>+ €500 – Palk</li>
+            <li>- €50 – Toidupood</li>
+            <li>- €20 – Transport</li>
+        </ul>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
